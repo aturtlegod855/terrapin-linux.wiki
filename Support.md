@@ -1,0 +1,1 @@
+You can supportv this project by leaving a pull/merge request, all of them are reviewed by me and taken into consideration so if it takes a while for your commit to get reviewed it is normal
